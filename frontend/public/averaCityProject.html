@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AVIRA CITY PROJECT</title>
+    <style> 
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        font-family: Arial, sans-serif;
+    }
+
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 23px;
+        background-color: #0B4F71;
+    }
+    .project-first-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #FFFFFF;
+    }
+    .project-second-title {
+        font-size: 24px;
+        font-weight: bold;
+        color: #FFD166;
+        padding-left: 20px;
+    }
+    nav {
+        display: flex;
+        gap: 20px;
+    }
+    nav span {
+        color: #FFFFFF;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    .description {
+        text-align: center;
+        padding: 100px;
+        background-color: #72C7E7;
+    }
+    h5 {
+        font-size: 18px;
+        color: #FFFFFF;
+    }
+    h1 {
+        font-size: 50px;
+        color: #FFFFFF;
+        margin: 10px 0;
+    }
+    p {
+        font-size: 16px;
+        color: black;
+        margin-bottom: 30px;
+    }
+    .btn button {
+        background-color: #FFD166;
+        color: black;
+        border: 1px solid #FFD166;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 50px;
+        font-weight: bold;
+        
+    }
+    main {
+        padding: 50px;
+        background-color: #EAF6FF;
+    }
+    .places {
+    background-color: #eaf6ff;
+    padding: 80px 20px;
+    text-align: center;
+    min-height: 100vh;
+}
+
+/* Section Heading */
+.places h2 {
+    color: #096b96;
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+/* Description */
+.places .desc {
+    color: #52758e;
+    font-size: 21px;
+    margin-bottom: 52px;
+}
+
+/* Cards Container */
+.places-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 32px;
+    max-width: 1360px;
+    margin: 0 auto;
+}
+
+/* Individual Card */
+.place-card {
+    background-color: #ffffff;
+    border: 2px solid #e5a600;
+    border-radius: 20px;
+    box-shadow: 0 3px 12px rgba(218, 165, 0, 0.4);
+
+    width: 25%;
+    max-width: 315px;
+    min-height: 435px;
+
+    padding: 38px 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Card Number */
+.place-number {
+    color: #dda000;
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* Card Heading */
+.place-card h3 {
+    color: #08668f;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Card Description */
+.place-card p {
+    color: #557891;
+    font-size: 20px;
+    line-height: 1.65;
+    margin-bottom: 22px;
+}
+
+/* Button */
+.place-card button {
+    background-color: #ffce62;
+    color: #073e66;
+    border: none;
+    border-radius: 30px;
+
+    padding: 12px 24px;
+    font-size: 17px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button Hover */
+.place-card button:hover {
+    background-color: #e5a600;
+    transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 1000px) {
+    .places-container {
+        flex-wrap: wrap;
+    }
+
+    .place-card {
+        width: 45%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 600px) {
+    .places {
+        padding: 50px 15px;
+    }
+
+    .places h2 {
+        font-size: 30px;
+    }
+
+    .places .desc {
+        font-size: 17px;
+        margin-bottom: 35px;
+    }
+
+    .places-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .place-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+.highlights {
+    background-color: #0B668F;
+    border-radius: 20px;
+    padding: 40px;
+}
+.highlights h2 {
+    text-align: center;
+    color: #FFD166;
+}
+.hdesc{
+    padding-top :15px;
+    text-align: center;
+    color: white;
+}
+.populations {
+    display: flex;
+}
+
+        
+    </style>
+</head>
+<body>
+    <header>
+
+        <div class="project-name">
+            <span class="project-first-title">AVIRA </span>
+            <span class="project-second-title">CITYPULSE</span>
+
+        </div>   
+
+        <nav>
+
+            <span >Home</span>
+            <span>Places</span>
+            <span>Events</span>
+            <span>About</span>
+
+        </nav>
+
+    </header>
+
+    <section class="description"> 
+
+        <h5>WELCOME TO YOUR CITY</h5>
+
+        <h1>DISCOVERY THE<br>BEAUTY OF YOUR CITY</h1>
+
+        <P>Explore historical places, beautiful parks, exciting events and amazing destinations<br>around your city.</P>
+
+        <div class="btn">
+
+            <button>EXPLORE NOW</button>
+
+        </div>
+
+    </section>
+
+   
+<main>
+    <section class="places">
+
+        <h2>POPULAR PLACES</h2>
+
+        <p class="desc">
+            Explore the most popular destinations in the city.
+        </p>
+
+        <div class="places-container">
+
+            <article class="place-card">
+                <span class="place-number">01</span>
+                <h3>Historical Places</h3>
+                <p>Discover ancient monuments and historical buildings that tell the story of our city.</p>
+                <button>Explore More</button>
+            </article>
+
+            <article class="place-card">
+                <span class="place-number">02</span>
+                <h3>Parks & Gardens</h3>
+                <p>Enjoy peaceful green spaces, beautiful gardens and relaxing outdoor environments.</p>
+                <button>Explore More</button>
+            </article>
+
+            <article class="place-card">
+                <span class="place-number">03</span>
+                <h3>Shopping Destinations</h3>
+                <p>Experience popular shopping streets, markets and modern shopping destinations.</p>
+                <button>Explore More</button>
+            </article>
+
+            <article class="place-card">
+                <span class="place-number">04</span>
+                <h3>Museums</h3>
+                <p>Explore art, culture, science and fascinating collections from different periods.</p>
+                <button>Explore More</button>
+            </article>
+
+        </div>
+
+    </section>
+
+    <section class="highlights">
+        <h2>CITY HIGHLIGHTS</h2>
+        <p class="hdesc">Discover what makes our city special.</p>
+        <div class="populations">
+
+            <article class="population">
+                <span class="population-number">10M+</span>
+                <h3>Population</h3>
+            </article>
+            <article class="place">
+                <span class="place-number">250+</span>
+                <h3>Popular Places</h3>
+            </article>
+             <article class="event">
+                <span class="event-number">100+</span>
+                <h3>Annual Events</h3>
+             </article>
+             <article class="cultures">
+                <span class="culture-number">365</span>
+                <h3>Days of Culture</h3>
+             </article>
+
+        </div>
+
+    </section>
+
+    <section class="events">
+
+        <h3>UPCOMING EVENTS</h3>
+        <p class="upd">Be part of the exciting celebrations happening in our city.</p>
+        <div class="events-contanier">
+
+            <article class="cultural-festival">
+                
+            </article>
+        </div>
+
+    </section>
+</main>
+
+
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restrurent Project</title>
+     <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+         body {
+        font-family: Arial, Arial, Helvetica, sans-serif;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            padding: 30px;
+            background-color:#08070B;
+            border-bottom: 2px solid #B99AE8 ;
+            
+        }
+       .name{
+        color: white;
+        font-size: 30px;
+       }
+       .bi-stars{
+        color:#D6B45D ;
+       }
+       nav{
+        color: white;
+        justify-content: space-between;
+        text-align: center;
+        display: flex;
+        gap: 20px;
+        
+       }
+       button{
+        color: black;
+        background-color: #D6B45D;
+        padding: 10px;
+        /* font-size: 10px; */
+        font-weight: bold;
+       }
+       .hero {
+    min-height: 100vh;
+    background-color: #1d1425;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px ;
+}
+
+.welcome {
+    color: #d9b653;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 7px;
+    margin-bottom: 52px;
+}
+.hero h1 {
+    color: #ffffff;
+    font-size: clamp(42px, 5vw, 92px);
+    font-weight: 300;
+    line-height: 1.2;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
+}
+
+.hero h1 span {
+    color: #b994e5;
+}
+.description {
+    color: #c9bdcf;
+    font-size: 25px;
+    font-weight: 500;
+    line-height: 1.6;
+    margin-bottom: 43px;
+}
+.menu-btn {
+    display: inline-block;
+    background-color: #dfbb59;
+    color: #17121b;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: bold;
+    padding: 20px 50px;
+    transition: 0.3s ease;
+}
+
+.menu-btn:hover {
+    background-color: #f0d17d;
+    transform: translateY(-3px);
+}
+.tagline {
+    color: #b994e5;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    margin-top: 60px;
+}
+
+     </style>
+</head>
+<body>
+    <header>
+
+        <div class="name">
+            <span class="bi bi-stars"></span>
+            <span class="head-name">TASTORA.</span>
+        </div>
+
+        <nav>
+            <span>Home</span>
+            <span>About</span>
+            <span>Our Menu</span>
+            <span>Specials</span>
+            <span>Contact</span>
+        </nav>
+
+        <button>RESERVE A TABLE</button>
+
+    </header>
+    <main>
+
+        <section class="hero">
+
+            <p class="welcome">WELCOME TO TASTORA</p>
+
+            <h1>
+                EXPERIENCE THE<br>
+                ART OF <span>FINE DINING</span>
+            </h1>
+
+            <p class="description">
+                Discover extraordinary flavors, elegant dining and unforgettable moments crafted
+                <br>
+                with passion.
+            </p>
+
+            <a href="#" class="menu-btn">EXPLORE OUR MENU</a>
+
+            <p class="tagline">
+                A PERFECT BLEND OF TASTE & ELEGANCE
+            </p>
+
+        </section>
+
+        <section class="second">
+            <div class="first-dev">
+                <h5>OUR STORY</h5>
+                <h1>MORE THAN JUST<br>
+                    <span>A RESTAURANT</span>
+                </h1>
+                <P>TASTORA is a destination for people who appreciate exceptional food<br>
+                    and<br>
+                    beautiful dining experiences.</P>
+                    <button>DISCOVER MORE</button>
+            </div>
+            <div class="second-dev">
+                
+            </div>
+
+        </section>
+
+    </main>
+</body>
+</html>

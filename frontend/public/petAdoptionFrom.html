@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Adoption</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+        }
+        body
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .contanier
+        {
+            width:950px;
+            background:#FFFFFF;
+            display:flex;
+            border-radius:15px;
+            overflow:hidden;
+            box-shadow:0px 10px 30px rgba(0,0,0,0.2);
+        }
+        .left{
+            width:40%;
+            background: #8B5E3C;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }   
+
+        .left img{
+            width:100%;
+            height:420px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+
+        .left h1{
+            margin-top:20px;
+            font-size:34px;
+        }
+
+        .left p{
+            margin-top:15px;
+            line-height:28px;
+            font-size:18px;
+        }
+        
+
+
+    </style>
+</head>
+<body>
+    <div class="contanier">
+        <div class="left">
+            <img src="images/puppy-photo.jpg">
+            <h1>🐾 HAPPY PAWS</h1>
+            <p>Find Your Forever Friend ❤️
+                <br>
+                <br>
+            Love • Care • Adopt</p>
+        </div>
+        <div class="right">
+            <h1>Pet Adoption Registration</h1>
+            <form action="">
+                <label >Adopter Name</label>
+                <input type="text" placeholder="Enter Your Name">
+                <label >Create Password</label>
+                <input type="text" placeholder="Create Password">
+                <label >Email Address</label>
+                <input type="text" placeholder="Ebter Email">
+                <label >Instagram Profile</label>
+                <input type="text" placeholder="https://instagram.com/username">
+                <label >Preferred Pet</label>
+                <input type="text" placeholder="Search Your Pet" list="pets-name">
+                <datalist id="pets-name">
+                    <option >Golden Retriver</option>
+                    <option >Labrador</option>
+                    <option >Beagle</option>
+                    <option >German Shepherd</option>
+                    <option >Persian Cat</option>
+                    <option >Rabbit</option>
+                </datalist>
+                <label >Home Size (Sq.ft)</label>
+                <input type="text" value="800">
+                <label >Application ID</label>
+                <input type="text" value="ADP2026" readonly>
+                <label >Application Status</label>
+                <input type="text" value="Pending Verification" disabled>
+                <button>🐾Adopt Now</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

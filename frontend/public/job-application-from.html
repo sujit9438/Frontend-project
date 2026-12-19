@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application From</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body
+        {
+            display: flex;
+
+            background-color: #1E2835;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 150vh;
+        }
+        .container {
+            width: 600px;
+
+            background-color:#FFFFFF ;
+
+            padding: 2rem;
+
+            border-radius: 10px;
+
+            box-shadow: 0 0 10px gray;
+        }
+         h1 {
+            text-align: center;
+
+            margin-bottom: 25px;
+
+            color: #DC2626;
+        }
+        label {
+             display: block; 
+
+            margin-top: 10px;
+
+            margin-bottom: 5px;
+
+            font-weight: bold;
+        }
+         input 
+        {
+            width: 100%;
+
+            padding: 10px;
+
+            border: 1px solid gray;
+
+            border-radius: 5px;
+
+            font-size: 1rem;
+        }
+        .lanuages 
+        {
+             display: flex;
+             align-items: center;
+             gap: 8px;
+        }
+
+        .lanuages input[type="checkbox"] 
+        {
+            width: 16px;
+            height: 16px;
+            margin: 0;
+        }
+        .address input
+        {
+            width: 100%;
+            height: 100px;
+            text-align: top;
+            padding: 10px;
+            padding-top: 0;
+           
+            
+        }
+        .terms
+        {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .terms input[type="checkbox"]
+        {
+            width: 16px;
+            height: 16px;
+            margin: 0;
+        }
+        button 
+        {
+            width: 100%;
+
+            margin-top: 25px;
+
+            padding: 12px;
+
+            border: none;
+
+            border-radius: 5px;
+
+            background:#DC2626;
+
+            color: white;
+
+            font-size: 1rem;
+
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Job Application From</h1>
+        <form>
+            <label>Application ID</label>
+            <input type="text" value="APP2026001" readonly>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Full Name">
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email Adddress">
+            <label>Phone Number</label>
+            <input type="number" placeholder="Enter Mobile Number">
+            <label>Experience (Years)</label>
+            <input type="number" min="1" max="20" placeholder="Enter Experience">
+            <label>Expected Salary</label>
+            <input type="number" min="10000" max="100000" placeholder="Enter Expected Salary" >
+            <div class="upload-file">
+                <label>Upload Resume</label>
+                <input type="file" >
+            </div >
+            <label>Skills</label>
+            <div class="lanuages">
+                <input type="checkbox" id="html">
+                <label for="html"> HTML </label>
+                <input type="checkbox" id="css">
+                <label for="css"> CSS </label>
+                <input type="checkbox" id="javascript">
+                <label for="javascript"> JavaScript </label>
+                <input type="checkbox" id="java">
+                <label for="java"> Java </label>      
+            </div>
+             
+
+            <div class="address">
+            <label>Address</label>
+            <input type="text" placeholder="Enter Your Address">
+            </div>
+
+            <div class="terms">
+            <input type="checkbox" id="term">
+            <label for="term">I Accept the Declaration</label>
+            </div>
+
+            <button>Apply</button>
+
+        </form>
+    </div>
+</body>
+</html>

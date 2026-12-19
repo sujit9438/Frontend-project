@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#E6F0FF ;
+        }
+        .container
+        {
+            width:450px;
+            height: 780px;
+            background:white;
+            margin:40px auto;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0px 0px 10px gray;
+        }
+        h1
+        {
+            color:#0B63CE ;
+            text-align: center;
+        }
+        h3
+        {
+            color: #808080;
+            text-align: center;
+            padding-top: 10px;
+        }
+        form
+        {
+            padding-top: 10px;
+            font-weight: bold;
+            
+        }
+        label
+        {
+            display: block;
+            padding-top: 10px;
+            margin-bottom: 5px;
+        }
+        button
+        {
+            display: block;
+        }
+        input
+        {
+            width:100%;
+            padding:10px;
+            border:1px solid gray;
+            border-radius:5px;
+            font-size:15px;
+        }
+        button
+        {
+             width:100%;
+            padding:12px;
+            margin-top:25px;
+            background:#0b63ce;
+            color:white;
+            border:none;
+            border-radius:5px;
+            font-size:16px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TECHSTORE</h1>
+        <h3>Vendor Registration Portal</h3>
+        <form action="">
+        <label >Vendor Name</label>
+        <input type="text" placeholder="Enter Vendor Name">
+        <label >Password</label>
+        <input type="password" placeholder="Enter Password" minlength=“4” maxlength=“4”>
+        <label >Business Email</label>
+        <input type="email" placeholder="Enter Business Email" minlength="5" maxlength="10">
+        <label >Company Website</label>
+        <input type="url" placeholder="https://example.com">
+        <label >Search Products</label>
+        <input type="text" placeholder="Search Product" list="Product">
+        <datalist id="Product">
+            <option >Mobile</option>
+            <option >Laptop</option>
+            <option >Headphones</option>
+            <option >Gaming</option>
+            <option >Accessories</option>
+        </datalist>
+        <label >Quantity</label>
+        <input type="number" value="1" >
+        <label >Vendor ID</label>
+        <input type="text" value="TV1024" readonly>
+        <label >GST Number</label>
+        <input type="text" value="29ABCDE1234F1Z5" disabled>
+        <button>Register Vendor</button>
+       </form>
+    </div>
+</body>
+</html>

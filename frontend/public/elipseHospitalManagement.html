@@ -1,0 +1,357 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elipse Hospital Management System</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #dce9ff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main Container */
+        .container {
+            width: 90%;
+            margin: 7px auto;
+            background-color: white;
+            border: 1px solid black;
+        }
+
+        /* Header */
+        header {
+            background-color: #13a5df;
+            text-align: center;
+            padding: 27px;
+            border-bottom: 1px solid #888;
+        }
+
+        header h2 {
+            font-size: 23px;
+        }
+
+        /* Top Section */
+        .top-section {
+            display: flex;
+            border-bottom: 1px solid #888;
+        }
+
+        .doctor-section {
+            width: 50%;
+            padding: 10px;
+            border-right: 1px solid #888;
+        }
+
+        .patient-section {
+            width: 50%;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        /* Common Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        td, th {
+            border: 1px solid gray;
+            padding: 8px;
+            font-size: 15px;
+        }
+
+        th {
+            background-color: #13a5df;
+            font-weight: bold;
+        }
+
+        .doctor-section > table td,
+        .patient-section > table td {
+            width: 50%;
+            height: 33px;
+        }
+
+        /* Degree Table */
+        .nested-table {
+            width: 100%;
+        }
+
+        .nested-table th,
+        .nested-table td {
+            padding: 5px;
+            border: 1px solid #aaa;
+        }
+
+        /* Appointment Section */
+        .appointment-section {
+            padding: 10px;
+            border-bottom: 1px solid #888;
+        }
+
+        .appointment-section > table th {
+            padding: 9px;
+        }
+
+        .appointment-section > table td {
+            height: 56px;
+        }
+
+        /* Fee Details */
+        .fee-cell {
+            width: 39%;
+            padding: 8px;
+        }
+
+        .fee-table th {
+            padding: 5px;
+            border: 1px solid #aaa;
+        }
+
+        .fee-table tr:last-child th {
+            background-color: #13a5df;
+        }
+
+        /* Medical Section */
+        .medical-section {
+            padding: 10px;
+            border-bottom: 1px solid #888;
+        }
+
+        .medical-section table th {
+            padding: 8px;
+        }
+
+        .medical-section table td {
+            height: 33px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #13a5df;
+            text-align: center;
+            padding: 10px;
+        }
+
+        footer h4 {
+            font-size: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h2>ELIPSE HOSPITAL MANAGEMENT SYSTEM</h2>
+        </header>
+
+        <!-- Doctor and Patient Details -->
+        <section class="top-section">
+
+            <!-- Doctor Details -->
+            <div class="doctor-section">
+
+                <table>
+                    <tr>
+                        <th colspan="2">Doctor Details</th>
+                    </tr>
+
+                    <tr>
+                        <td>ID</td>
+                        <td>D101</td>
+                    </tr>
+
+                    <tr>
+                        <td>Name</td>
+                        <td>Dr. Rahul</td>
+                    </tr>
+
+                    <tr>
+                        <td>Department</td>
+                        <td>Cardiology</td>
+                    </tr>
+
+                    <tr>
+                        <td>Experience</td>
+                        <td>10 Years</td>
+                    </tr>
+
+                    <tr>
+                        <td>Qualification</td>
+                        <td>
+                            <table class="nested-table">
+                                <tr>
+                                    <th>Degree</th>
+                                </tr>
+                                <tr>
+                                    <td>MBBS</td>
+                                </tr>
+                                <tr>
+                                    <td>MD</td>
+                                </tr>
+                                <tr>
+                                    <td>DM</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+
+            <!-- Patient Details -->
+            <div class="patient-section">
+
+                <table>
+                    <tr>
+                        <th colspan="2">Patient Details</th>
+                    </tr>
+
+                    <tr>
+                        <td>ID</td>
+                        <td>P201</td>
+                    </tr>
+
+                    <tr>
+                        <td>Name</td>
+                        <td>Allen</td>
+                    </tr>
+
+                    <tr>
+                        <td>Age</td>
+                        <td>22</td>
+                    </tr>
+
+                    <tr>
+                        <td>Disease</td>
+                        <td>Viral Fever</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blood Group</td>
+                        <td>O+</td>
+                    </tr>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Appointment Details -->
+        <section class="appointment-section">
+
+            <table>
+                <tr>
+                    <th colspan="5">Appointment Details</th>
+                </tr>
+
+                <tr>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Room</th>
+                    <th>Status</th>
+
+                    <td rowspan="3" class="fee-cell">
+
+                        <table class="fee-table">
+                            <tr>
+                                <th colspan="2">Fee Details</th>
+                            </tr>
+
+                            <tr>
+                                <th>Consultation</th>
+                                <th>₹1000</th>
+                            </tr>
+
+                            <tr>
+                                <th>Medicine</th>
+                                <th>₹1200</th>
+                            </tr>
+
+                            <tr>
+                                <th>Tests</th>
+                                <th>₹300</th>
+                            </tr>
+
+                            <tr>
+                                <th>Total</th>
+                                <th>₹2500</th>
+                            </tr>
+                        </table>
+
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>10-Jul</td>
+                    <td>10:30 AM</td>
+                    <td>203</td>
+                    <td>Confirmed</td>
+                </tr>
+
+                <tr>
+                    <td>11-Jul</td>
+                    <td>11:00 AM</td>
+                    <td>205</td>
+                    <td>Pending</td>
+                </tr>
+            </table>
+
+        </section>
+
+        <!-- Medical Test Report -->
+        <section class="medical-section">
+
+            <table>
+                <tr>
+                    <th colspan="3">Medical Test Report</th>
+                </tr>
+
+                <tr>
+                    <th>Test</th>
+                    <th>Result</th>
+                    <th>Normal Range</th>
+                </tr>
+
+                <tr>
+                    <td>Blood Test</td>
+                    <td>Normal</td>
+                    <td>4.5 - 5.5</td>
+                </tr>
+
+                <tr>
+                    <td>Sugar</td>
+                    <td>120 mg/dL</td>
+                    <td>80 - 140</td>
+                </tr>
+
+                <tr>
+                    <td>ECG</td>
+                    <td>Normal</td>
+                    <td>Healthy</td>
+                </tr>
+            </table>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <h4>Generated By : Hospital ERP System</h4>
+        </footer>
+
+    </div>
+
+</body>
+</html>

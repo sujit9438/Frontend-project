@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Gamer's Hub</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        header {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 22px 10px;
+        }
+        header h1 { font-size: 28px; margin-bottom: 10px; }
+        header p { font-size: 18px; }
+
+        /* Main + grid */
+        main { flex: 1; padding: 35px 40px; }
+
+        .games {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 28px;
+        }
+
+        /* Card */
+        .card {
+            display: flex;
+            flex-direction: column;
+            background-color: white;
+            border: 1px solid #999;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        .card-header { width: 100%; height: 210px; }
+        .card-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+        .card-body { flex: 1; padding: 15px 18px; }
+        .card-title { text-align: center; }
+        .card-title h2 { font-size: 28px; margin: 5px 0 10px; }
+        .card-title p { font-size: 18px; margin: 10px 0; }
+        .card-title .rating { font-size: 21px; margin: 12px 0; }
+
+        .card-details {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 15px;
+        }
+        .card-details span { font-size: 16px; }
+
+        /* Button */
+        .card-footer { padding: 0 18px 17px; }
+        .card-footer button {
+            width: 100%;
+            padding: 14px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .card-footer button:hover { background-color: #333; }
+
+        /* Footer */
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 18px 10px;
+            font-size: 18px;
+        }
+
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .games { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            main { padding: 25px 15px; }
+            .games { grid-template-columns: 1fr; max-width: 360px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Elite Gamer's Hub</h1>
+        <p>Your Favorite PC Games in One Place</p>
+    </header>
+
+    <main>
+        <section class="games">
+
+            <article class="card">
+                <div class="card-header">
+                    <img class="card-img" src="../public /images/GTA.jpg" alt="GTA VI">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">
+                        <h2>GTA VI</h2>
+                        <p>Action Adventure Game</p>
+                        <p class="rating">⭐⭐⭐⭐⭐</p>
+                    </div>
+                    <div class="card-details">
+                        <span>Platform : PC</span>
+                        <span>Price : ₹3499</span>
+                        <span>Storage : 150 GB</span>
+                        <span>Mode : Single / Online</span>
+                    </div>
+                </div>
+                <div class="card-footer"><button type="button">Buy Now</button></div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <img class="card-img" src="../public /images/FC 26.jpg" alt="FC 26">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">
+                        <h2>FC 26</h2>
+                        <p>Football Simulation</p>
+                        <p class="rating">⭐⭐⭐⭐⭐</p>
+                    </div>
+                    <div class="card-details">
+                        <span>Platform : PS5</span>
+                        <span>Price : ₹2999</span>
+                        <span>Storage : 90 GB</span>
+                        <span>Mode : Online</span>
+                    </div>
+                </div>
+                <div class="card-footer"><button type="button">Buy Now</button></div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <img class="card-img" src="../public /images/RDR 2.jpg" alt="Red Dead Redemption 2">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">
+                        <h2>RDR 2</h2>
+                        <p>Open World Adventure</p>
+                        <p class="rating">⭐⭐⭐⭐⭐</p>
+                    </div>
+                    <div class="card-details">
+                        <span>Platform : PC</span>
+                        <span>Price : ₹1999</span>
+                        <span>Storage : 120 GB</span>
+                        <span>Mode : Story</span>
+                    </div>
+                </div>
+                <div class="card-footer"><button type="button">Buy Now</button></div>
+            </article>
+
+            <article class="card">
+                <div class="card-header">
+                    <img class="card-img" src="images/minecraft.jpg" alt="Minecraft">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">
+                        <h2>Minecraft</h2>
+                        <p>Sandbox Survival Game</p>
+                        <p class="rating">⭐⭐⭐⭐⭐</p>
+                    </div>
+                    <div class="card-details">
+                        <span>Platform : PC</span>
+                        <span>Price : ₹1499</span>
+                        <span>Storage : 5 GB</span>
+                        <span>Mode : Single / Multiplayer</span>
+                    </div>
+                </div>
+                <div class="card-footer"><button type="button">Buy Now</button></div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Elite Gamer's Hub. All Rights Reserved.</p>
+    </footer>
+
+</body>

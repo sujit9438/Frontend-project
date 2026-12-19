@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <link rel="stylesheet" href="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+  <title>Sign up • Instagram</title>
+
+  <style>
+    :root {
+      --blue: #0064e0;
+      --text: #1c2b33;
+      --muted: #5d6c7b;
+      --border: #ced0d4;
+      --bg-secondary: #f1f4f7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Optimistic Display", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: #fff;
+      line-height: 1.3;
+    }
+
+    a { color: var(--blue); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 420px;
+      margin: 0 auto;
+      padding: 24px 16px 16px;
+    }
+
+    .back {
+      display: inline-block;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .meta-logo i {
+  color: #0064e0;
+  font-size: 22px;
+  line-height: 1;
+}
+
+    .meta-logo {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      margin: 14px 0 8px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      height: 48px;
+      padding: 0 14px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text);
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      outline: none;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    input::placeholder { color: var(--muted); }
+
+    input:focus,
+    select:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(0, 100, 224, 0.15);
+    }
+
+    .note {
+      font-size: 15px;
+      margin: 12px 0 4px;
+    }
+
+    .birthday-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 22px;
+    }
+
+    .help {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 18px;
+      height: 18px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1.5px solid var(--text);
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .birthday {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    select {
+      appearance: none;
+      -webkit-appearance: none;
+      padding-right: 34px;
+      cursor: pointer;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%231c2b33' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 12px center;
+    }
+
+    /* Grey placeholder text until a real option is chosen */
+    select:invalid { color: var(--muted); }
+    select option { color: var(--text); }
+
+    .legal {
+      font-size: 14px;
+      margin-top: 12px;
+    }
+
+    .legal.first { margin-top: 28px; }
+
+    .btn {
+      display: block;
+      width: 100%;
+      height: 40px;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 500;
+      border: none;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: filter 0.15s;
+    }
+
+    .btn:hover { filter: brightness(0.95); }
+
+    .btn.primary {
+      margin-top: 18px;
+      color: #fff;
+      background: var(--blue);
+    }
+
+    .btn.secondary {
+      margin-top: 10px;
+      color: var(--text);
+      background: var(--bg-secondary);
+    }
+
+    footer {
+      max-width: 900px;
+      margin: 32px auto 40px;
+      padding: 0 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 12px;
+    }
+
+    footer nav a {
+      color: var(--muted);
+      font-weight: 400;
+    }
+
+    .copyright {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .copyright select {
+      width: auto;
+      height: auto;
+      padding: 0 16px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+      border: none;
+      background-size: 12px;
+      background-position: right center;
+      box-shadow: none;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <a href="#" class="back" aria-label="Back">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+    </a>
+
+   <div class="meta-logo">
+     <i class="bi bi-meta"></i>
+     <span>Meta</span>
+  </div>
+
+    <h1>Get started on Instagram with a Meta Account</h1>
+    <p class="subtitle">A Meta Account lets you access multiple Meta technologies, like Instagram, easily and securely.</p>
+
+    <form>
+      <label for="contact">Mobile number or email</label>
+      <input type="text" id="contact" placeholder="Mobile number or email" />
+      <p class="note">You may receive notifications from us. <a href="#">Learn why we ask for your contact information</a></p>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" placeholder="Password" />
+
+      <label class="birthday-label">
+        Birthday
+        <span class="help" title="Why we ask for your birthday">?</span>
+      </label>
+      <div class="birthday">
+        <select required aria-label="Month">
+          <option value="" disabled selected>Month</option>
+          <option>January</option><option>February</option><option>March</option>
+          <option>April</option><option>May</option><option>June</option>
+          <option>July</option><option>August</option><option>September</option>
+          <option>October</option><option>November</option><option>December</option>
+        </select>
+
+        <select required aria-label="Day">
+          <option value="" disabled selected>Day</option>
+          <option>1</option><option>2</option><option>3</option><option>4</option>
+          <option>5</option><option>6</option><option>7</option><option>8</option>
+          <option>9</option><option>10</option><option>11</option><option>12</option>
+          <option>13</option><option>14</option><option>15</option><option>16</option>
+          <option>17</option><option>18</option><option>19</option><option>20</option>
+          <option>21</option><option>22</option><option>23</option><option>24</option>
+          <option>25</option><option>26</option><option>27</option><option>28</option>
+          <option>29</option><option>30</option><option>31</option>
+        </select>
+
+        <select required aria-label="Year">
+          <option value="" disabled selected>Year</option>
+          <option>2026</option><option>2025</option><option>2024</option><option>2023</option>
+          <option>2022</option><option>2021</option><option>2020</option><option>2019</option>
+          <option>2018</option><option>2017</option><option>2016</option><option>2015</option>
+          <option>2014</option><option>2013</option><option>2012</option><option>2011</option>
+          <option>2010</option><option>2009</option><option>2008</option><option>2007</option>
+          <option>2006</option><option>2005</option><option>2004</option><option>2003</option>
+          <option>2002</option><option>2001</option><option>2000</option><option>1999</option>
+          <option>1998</option><option>1997</option><option>1996</option><option>1995</option>
+          <option>1994</option><option>1993</option><option>1992</option><option>1991</option>
+          <option>1990</option><option>1989</option><option>1988</option><option>1987</option>
+          <option>1986</option><option>1985</option><option>1984</option><option>1983</option>
+          <option>1982</option><option>1981</option><option>1980</option><option>1979</option>
+          <option>1978</option><option>1977</option><option>1976</option><option>1975</option>
+          <option>1974</option><option>1973</option><option>1972</option><option>1971</option>
+          <option>1970</option><option>1969</option><option>1968</option><option>1967</option>
+          <option>1966</option><option>1965</option><option>1964</option><option>1963</option>
+          <option>1962</option><option>1961</option><option>1960</option><option>1959</option>
+          <option>1958</option><option>1957</option><option>1956</option><option>1955</option>
+          <option>1954</option><option>1953</option><option>1952</option><option>1951</option>
+          <option>1950</option><option>1949</option><option>1948</option><option>1947</option>
+          <option>1946</option><option>1945</option><option>1944</option><option>1943</option>
+          <option>1942</option><option>1941</option><option>1940</option><option>1939</option>
+          <option>1938</option><option>1937</option><option>1936</option><option>1935</option>
+          <option>1934</option><option>1933</option><option>1932</option><option>1931</option>
+          <option>1930</option>
+        </select>
+      </div>
+
+      <label for="fullname">Name</label>
+      <input type="text" id="fullname" placeholder="Full name" />
+
+      <label for="username">Username</label>
+      <input type="text" id="username" placeholder="Username" />
+
+      <p class="legal first">People who use our service may have uploaded your contact information to Instagram. <a href="#">Learn more</a>.</p>
+      <p class="legal">By tapping Submit, you agree to create an account and to Instagram's <a href="#">Terms</a>, <a href="#">Privacy Policy</a> and <a href="#">Cookies Policy</a>.</p>
+      <p class="legal">The <a href="#">Privacy Policy</a> describes the ways we can use the information we collect when you create an account. For example, we use this information to provide, personalize and improve our products, including ads.</p>
+
+      <button type="button" class="btn primary">Submit</button>
+      <button type="button" class="btn secondary">I already have an account</button>
+    </form>
+  </main>
+
+  <footer>
+    <nav>
+      <a href="#">Meta</a><a href="#">About</a><a href="#">Blog</a><a href="#">Jobs</a><a href="#">Help</a><a href="#">API</a><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Locations</a><a href="#">Instagram Lite</a><a href="#">Contact Uploading &amp; Non-Users</a><a href="#">Meta Verified</a>
+    </nav>
+    <div class="copyright">
+      <select aria-label="Language"><option>English</option></select>
+      <span>© 2026 Instagram from Meta</span>
+    </div>
+  </footer>
+</body>
+</html>
